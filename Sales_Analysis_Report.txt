@@ -1,0 +1,14 @@
+SALES DATA ANALYSIS REPORT
+============================
+
+Total Sales: 259900
+Total Profit: 51980.0
+Best Selling Product: Laptop
+Best Performing City: Mumbai
+Best Category: Electronics
+Highest Sales Month: January
+
+Business Recommendations:
+Increase stock of Laptop
+Focus marketing in Mumbai
+Promote Electronics category

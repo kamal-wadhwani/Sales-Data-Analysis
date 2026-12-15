@@ -1,0 +1,11 @@
+Order_ID,Date,Product,Category,Quantity,Price,City,Sales,Month,Profit
+101,2026-01-05,Laptop,Electronics,2,45000,Mumbai,90000,January,18000.0
+102,2026-01-08,Mouse,Accessories,5,500,Thane,2500,January,500.0
+103,2026-01-12,Keyboard,Accessories,3,1200,Mumbai,3600,January,720.0
+104,2026-02-02,Mobile,Electronics,2,20000,Navi Mumbai,40000,February,8000.0
+105,2026-02-10,Headphones,Accessories,4,1500,Thane,6000,February,1200.0
+106,2026-02-15,Laptop,Electronics,1,45000,Mumbai,45000,February,9000.0
+107,2026-03-01,Mobile,Electronics,3,20000,Pune,60000,March,12000.0
+108,2026-03-10,Mouse,Accessories,10,500,Mumbai,5000,March,1000.0
+109,2026-03-18,Keyboard,Accessories,4,1200,Pune,4800,March,960.0
+110,2026-03-25,Headphones,Accessories,2,1500,Navi Mumbai,3000,March,600.0
