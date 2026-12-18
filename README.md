@@ -63,22 +63,21 @@ Profit was calculated using a 20% profit margin on sales.
 This project demonstrates practical skills in Python, Pandas, NumPy, data cleaning, data analysis, data visualization, and business insights generation.
 
 
-## How to Run the Project
 
-### 1. Install Required Libraries
-```bash
+
+ Install Required Libraries
+
 pip install pandas numpy matplotlib seaborn streamlit
-```
 
-### 2. Run Python Analysis
-```bash
+
+
 python sales_analysis.py
-```
 
-### 3. Run Streamlit Dashboard
-```bash
+
+ Run Streamlit Dashboard
+
 streamlit run app.py
-```
+
 
 ### 4. Open Dashboard
 After running the command, open the local URL displayed in your terminal (usually `http://localhost:8501`).
