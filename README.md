@@ -90,5 +90,3 @@ After running the command, open the local URL displayed in your terminal (usuall
 
 
 
-### 4. Open Dashboard
-After running the command, open the local URL displayed in your terminal (usually `http://localhost:8501`).
