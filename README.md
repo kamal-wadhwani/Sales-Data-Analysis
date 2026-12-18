@@ -65,18 +65,18 @@ This project demonstrates practical skills in Python, Pandas, NumPy, data cleani
 
 
 
- Install Required Libraries
+1.. Install Required Libraries
 
 pip install pandas numpy matplotlib seaborn streamlit
 
 
 
-python sales_analysis.py
+2.. python sales_analysis.py
 
 
- Run Streamlit Dashboard
+ 3.. Run Streamlit Dashboard
 
-streamlit run app.py
+4.. streamlit run app.py
 
 
 ### 4. Open Dashboard
